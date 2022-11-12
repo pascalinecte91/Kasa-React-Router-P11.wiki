@@ -10,11 +10,14 @@
 - Creer le dossier build : npm run build
 - npm run deploy
 
+redeployed  app = npm run deploy
+
 SI OK  = Published
 
 une branche a ete cree gh-pages  (dossier build integré)
 
 - Aller dans setting,  verifier branch gh-pages   /Root   save si besoin
+
 
 ## DONE   Wait ! ##
 
